@@ -1,0 +1,121 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARIABLES DE COLOR */
+:root {
+    --azul: #2b3a67;
+    --violeta: #6c63ff;
+    --gris: #f4f6fb;
+    --texto: #333;
+}
+
+/* GENERAL */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--texto);
+    background: white;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #2b3a67, #6c63ff);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+}
+
+.hero h2 {
+    margin: 10px 0;
+    font-weight: 400;
+}
+
+/* SOBRE MI */
+.about {
+    padding: 60px 20px;
+    background: var(--gris);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.about-img img {
+    width: 250px;
+    border-radius: 15px;
+}
+
+/* HABILIDADES */
+.skills {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.skills-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 200px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* GALERÍA */
+.gallery {
+    padding: 60px 20px;
+    background: var(--gris);
+    text-align: center;
+}
+
+.gallery-container {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.gallery img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* CONTACTO */
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.links a {
+    margin: 10px;
+    text-decoration: none;
+    color: var(--violeta);
+    font-weight: 600;
+}
+
+/* FOOTER */
+footer {
+    background: var(--azul);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
